@@ -1,0 +1,3 @@
+# Flat settings read by lib/config_loader.sh.
+size_warn_mb = 10
+prompt_gap = 2
